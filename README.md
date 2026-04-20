@@ -155,22 +155,32 @@ Model Training + GridSearchCV (5- or 10-fold CV, scored by ROC-AUC)
 
 ---
 
-## Results
+## Model Performance Summary
 
-Models ranked by ROC-AUC Score (primary metric):
+The following table shows the final performance metrics for all models, sorted by their **ROC-AUC** scores.
 
-| Model | ROC-AUC | Accuracy |
-|---|---|---|
-| **Logistic Regression (Tuned)** | **0.8418** | — |
-| GBM (Base) | ~0.83 | — |
-| Random Forest (Tuned) | — | — |
-| XGBoost (Tuned) | — | — |
-| ANN (Tuned) | — | — |
-| SVM (Tuned) | — | — |
-| KNN (Tuned) | — | — |
-| CART (Tuned) | — | — |
+| Rank | Model | Accuracy | ROC-AUC |
+| :--- | :--- | :---: | :---: |
+| 1 | **Lojistik Regresyon (Tuned)** | 0.7143 | **0.8418** |
+| 2 | Logistic Regression | 0.7309 | **0.8412** |
+| 3 | GBM Base | 0.8708 | **0.7964** |
+| 4 | XGBoost (Base) | 0.9335 | **0.7776** |
+| 5 | XGBoost (Tuned) | 0.9344 | **0.7753** |
+| 6 | SVM (Base) | 0.7945 | **0.7720** |
+| 7 | GBM (Tuned) | 0.9315 | **0.7679** |
+| 8 | Random Forest (Tuned) | 0.9198 | **0.7653** |
+| 9 | SVM (Tuned) | 0.8464 | **0.7532** |
+| 10 | Random Forest | 0.9280 | **0.7496** |
+
+### 📈 Observations
+* **Top Performer:** Logistic Regression (Tuned) achieved the highest **ROC-AUC of 0.8418**, making it the most reliable model for class separation despite having lower raw accuracy.
+
+* **Accuracy vs. AUC:** Tree-based models like **XGBoost** reached the highest accuracy (~93.4%), but their ROC-AUC scores were lower than the logistic models, indicating the importance of evaluating multiple metrics.
+
+* **ANN Performance:** The Artificial Neural Network models provided a solid balance of accuracy and AUC, though they did not outperform the top-ranked linear model in this specific iteration.
 
 > Exact values for each model are printed in the notebook's **Final Model Decision** section.
+
 
 ---
 
