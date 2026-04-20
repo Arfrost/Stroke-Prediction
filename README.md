@@ -161,7 +161,7 @@ The following table shows the final performance metrics for all models, sorted b
 
 | Rank | Model | Accuracy | ROC-AUC |
 | :--- | :--- | :---: | :---: |
-| 1 | **Lojistik Regresyon (Tuned)** | 0.7143 | **0.8418** |
+| 1 | **Logistic Regression (Tuned)** | 0.7143 | **0.8418** |
 | 2 | Logistic Regression | 0.7309 | **0.8412** |
 | 3 | GBM Base | 0.8708 | **0.7964** |
 | 4 | XGBoost (Base) | 0.9335 | **0.7776** |
