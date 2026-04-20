@@ -1,4 +1,4 @@
-# 🧠 Stroke Prediction — Machine Learning Classification
+# Stroke Prediction — Machine Learning Classification
 
 A comprehensive machine learning pipeline for predicting stroke risk using clinical patient data. The project covers the full workflow from exploratory data analysis and outlier handling to class imbalance correction with SMOTE, multi-model training, hyperparameter tuning, and final model selection.
 
@@ -6,7 +6,7 @@ A comprehensive machine learning pipeline for predicting stroke risk using clini
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Project Overview](#project-overview)
 - [Dataset](#dataset)
